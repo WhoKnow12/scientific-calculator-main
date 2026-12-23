@@ -1,0 +1,8 @@
+# Everything the app needs, plus the test tools.
+-r requirements.txt
+# Test runner.
+pytest>=7.0
+# Qt helpers for GUI tests (qtbot: clicks, key presses, signals).
+pytest-qt>=4.2
+# coverage % pytest --cov=core --cov=gui
+pytest-cov>=4.0

@@ -1,0 +1,6 @@
+# GUI toolkit (windows, tabs, keys).
+PyQt6>=6.4
+# Draws the graphs in the Function Plotter tab.
+matplotlib>=3.5
+# Fast arrays of x / f(x) values for plotting.
+numpy>=1.21
